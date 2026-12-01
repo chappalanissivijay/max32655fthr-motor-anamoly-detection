@@ -1,0 +1,18 @@
+{
+  "sample_rate": 48000,
+  "fft_size": 512,
+  "num_mel_bands": 24,
+  "frames_per_window": 32,
+  "window_seconds": 0.3413333333333333,
+  "feature_dim": 24,
+  "train_samples": 2551,
+  "test_samples": 333,
+  "test_accuracy_fp32": 1.0,
+  "test_accuracy_int8": 1.0,
+  "tp": 114,
+  "tn": 219,
+  "fp": 0,
+  "fn": 0,
+  "tflite_fp32_bytes": 4496,
+  "tflite_int8_bytes": 3864
+}
